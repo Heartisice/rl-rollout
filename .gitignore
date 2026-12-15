@@ -1,0 +1,60 @@
+# =========================
+# Data, Checkpoints & Outputs
+# =========================
+data/
+checkpoints/
+outputs/
+logs/
+wandb/
+runs/
+
+# Raw & processed data files
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.h5
+*.hdf5
+*.feather
+*.npy
+*.npz
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+
+# =========================
+# Python & Packaging Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Virtual Environments & Secrets
+# =========================
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# =========================
+# Jupyter / Colab & OS
+# =========================
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
